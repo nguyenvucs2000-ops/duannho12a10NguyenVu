@@ -1,0 +1,281 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title> Những Chú Mèo Của Nguyên Vũ:333333 </title>
+</head>
+
+<style>
+*{
+    box-sizing: border-box;
+}
+
+/* KHỐI BAO */
+.init{
+    margin: 24px auto;
+    padding: 22px;
+    background-color: #fdfcff;
+    border-radius: 20px;
+    font-family: 'Segoe UI', 'Poppins', sans-serif;
+    font-size: 18px;
+    box-shadow: 0 10px 30px rgba(180,170,220,0.25);
+    max-width: 1200px;
+}
+
+/* HEADER */
+.header{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    background: linear-gradient(135deg, #f7b2c4, #9ecbff);
+    border-radius: 24px;
+    color: white;
+}
+
+.logo img{
+    max-height: 100px;  
+    width:100%;
+    height:100%;
+    object-fit:contain;
+    border-radius:50%;
+}
+
+.title{
+    flex: 1;
+    font-size: 36px;
+    font-weight: 800;
+    text-align: center;
+    letter-spacing: 1px;
+    text-shadow: 0 2px 6px rgba(0,0,0,0.15);
+}
+
+/* MENU */
+nav{
+    background: linear-gradient(90deg, #9ecbff, #c7b7f2);
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    padding: 12px;
+    border-radius: 999px;
+    margin: 26px auto;
+    max-width: 1100px;
+    box-shadow: 0 8px 20px rgba(150,150,220,0.3);
+}
+
+nav a, .dropbtn{
+    color: white;
+    padding: 12px 20px;
+    text-decoration: none;
+    font-weight: 600;
+    border-radius: 999px;
+    transition: 0.3s;
+}
+
+nav a:hover, .dropbtn:hover{
+    background-color: rgba(255,255,255,0.35);
+    color: #374151;
+}
+
+/* DROPDOWN */
+.dropdown{
+    position: relative;
+}
+
+.dropdown-content{
+    display: none;
+    position: absolute;
+    background-color: #ffffff;
+    min-width: 180px;
+    border-radius: 16px;
+    box-shadow: 0 12px 30px rgba(0,0,0,0.15);
+    overflow: hidden;
+}
+
+.dropdown-content a{
+    color: #4b5563;
+    padding: 12px 16px;
+    display: block;
+}
+
+.dropdown-content a:hover{
+    background-color: #f7ecfa;
+    color: #a855f7;
+}
+
+.dropdown:hover .dropdown-content{
+    display: block;
+}
+
+/* MAIN */
+.main{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 28px;
+    padding: 10px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+/* BOX */
+.box{
+    flex: 1 1 calc(50% - 28px);
+    background-color: #ffffff;
+    border-radius: 24px;
+    padding: 22px;
+    box-shadow: 0 10px 25px rgba(200,190,240,0.25);
+}
+
+/* TIÊU ĐỀ */
+h1{
+    color: #7c6ee6;
+    font-size: 26px;
+    margin-bottom: 12px;
+    font-weight: 700;
+}
+
+/* MEDIA */
+img, video, audio{
+    border-radius: 16px;
+    margin-top: 10px;
+}
+
+/* FORM */
+textarea{
+    width: 100%;
+    border-radius: 16px;
+    border: 1px solid #c7b7f2;
+    padding: 12px;
+    font-size: 16px;
+}
+
+button{
+    background: linear-gradient(135deg, #f7b2c4, #c7b7f2);
+    color: white;
+    border: none;
+    padding: 10px 28px;
+    border-radius: 999px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover{
+    transform: scale(1.05);
+    box-shadow: 0 6px 20px rgba(200,150,220,0.5);
+}
+
+/* FOOTER */
+.footer{
+    background: linear-gradient(135deg, #9ecbff, #f7b2c4);
+    color: white;
+    text-align: center;
+    font-size: 15px;
+    border-radius: 24px;
+}
+
+.footer div{
+    margin: 6px 0;
+}
+/* VIỀN CHUNG CHO CÁC KHUNG */
+.init, .box, nav {
+    border: 3px solid rgba(124,110,230,0.5);
+}
+    h1{color: blue; font-family: tahoma;}
+</style>
+
+<body>
+
+<div class="init header">
+  <div class="logo">
+    <img src="anhmeo.jpg" width="300px" height="300px">
+  </div>
+  <div class="title">
+    NHỮNG CHÚ MÈO ĐÁNG YÊU
+  </div>
+</div>
+
+	
+<!-- Thanh menu -->
+    <nav>
+        <a href="#home">Trang chủ</a>
+        <a href="https://thptnguyenbinhkhiem.gialai.edu.vn/" target="_blank">My School</a> 
+      
+        <!-- Menu Dịch vụ có menu con -->
+        <div class="dropdown">
+            <button class="dropbtn">Lựa chọn</button>
+            <div class="dropdown-content">
+                <a href="https://cellphones.com.vn/sforum/hinh-nen-meo" target="_blank"> những chú mèo đáng yêu </a>
+                
+            </div>
+        </div>
+        <a href="https://www.facebook.com/nguyen.vu.0210?locale=vi_VN" target="_blank">Liên hệ</a>
+        <a href="thanhvien.html" target="_blank">Về chúng tôi</a>
+        <a href="https://ngoccs.edu.vn" target="_blank">Người hướng dẫn</a>
+    </nav>
+
+		
+	<div class="main">
+	
+        <div class="box">
+            <h1> Những câu nói của mèo </h1>
+            <table>
+            <tr style="font-style: italic;"> <td width="300">    
+            Con mèo mà trèo cây cau; <br>            
+            Hỏi thăm chú chuột đi đâu vắng nhà <br>            
+             <br>            
+            </td>
+            <td>
+               <img src="anhmeo1.jpg" width="300px" height="300px">
+            </td> 
+        </tr>
+    </table>
+            <p style="color: red;"> <em> Tác giả: dân gian</em>
+        </div>
+        <div class="box">
+            <h1> MÈO XIÊM </h1>
+           <img src="meoxiem.jpg" alt="Err" style="width: 100%; height: auto;">
+           
+        </div>
+        <div class="box">
+            <h1> NHẠC MÈO CHẾ SIÊU HAY </h1>
+           <p> <audio src="tiengmeo.mp3" controls  >  </audio> </p>
+        </div>
+        <div class="box">
+            <h1>Danh mục Video</h1>
+            <p> <video src="videomeo.mp4" controls width="300px" height="300px"></video> </p>
+        </div>
+    
+
+	</div>
+	   
+    <div class="init" style="background-color:lightskyblue; box-shadow: 0 0 8px;">
+      </div>
+       
+    <div class="init" style="background-color:lightskyblue; box-shadow: 0 0 8px;">
+    <p> <form action="https://ngoccs.edu.vn" method="POST "target="_blank"> </p>
+    <p>Đóng góp ý kiến:</p>
+
+    <form>
+        <p>Họ và tên:<br>
+        <textarea rows="5" cols="40"> </textarea>
+        <p>Email:<br>
+        <textarea rows="5" cols="40"> </textarea>
+    <p> Bình luận:</p>
+    <textarea rows="5" cols="40"> </textarea>
+    <p> <button> Gửi </button> </p>
+
+</form>
+    </div>
+    </div>
+
+	<div class="init footer"> 
+		<div style="color: red;"> ©️ NHÓM/TÁC GIẢ:Nguyên Vũ, Quốc Giang, Thảo Nhi 💗 </div>
+		<div style="color: blue;"> 📧 Địa chỉ: Lớp 12A10 - THPT NBK - Gia Lai </div>
+        <div style="color: violet;"> 📧 Email: nguyenvucs2008@gmail.com </div>
+
+	</div>
+</body>
+</html>
